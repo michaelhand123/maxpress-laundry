@@ -271,7 +271,8 @@ function Info() {
   )
 }
 
-export default function App() {
+
+  export default function App() {
   return (
     <>
       <Nav />
@@ -284,9 +285,14 @@ export default function App() {
       <Info />
       <footer>
         <div className="wrap">
+          <img className="footer-logo" src="/logo.png" alt="Logo MaXpress Coin Laundry" />
           <b>{C.nama}</b>
           <div>Cepat – Bersih – Higienis – Tidak dicampur</div>
           <div style={{ opacity: 0.75, marginTop: 6 }}>Mesin Maytag Commercial Laundry</div>
+          <hr className="footer-line" />
+          <p className="copyright">
+            © 2026 MaXpress Laundry. Developed by Mori
+          </p>
         </div>
       </footer>
       <a

@@ -138,3 +138,70 @@ footer b{font-family:'Baloo 2',sans-serif;font-size:20px;color:var(--yellow)}
 .wa-float:hover{transform:scale(1.07)}
 .wa-float svg{width:32px;height:32px}
 @media (prefers-reduced-motion:reduce){.social a,.wa-float{transition:none}}
+/* Logo & hak cipta di footer */
+.footer-logo{display:block;width:120px;height:120px;margin:0 auto 14px;background:#fff;border-radius:50%;padding:6px;object-fit:contain}
+.footer-line{border:0;border-top:1px solid rgba(255,255,255,.2);margin:22px auto 16px;max-width:520px}
+.copyright{margin:0;font-size:14px;opacity:.8}
+/* ===== Perbaikan tampilan HP ===== */
+body{overflow-x:hidden}
+
+@media (max-width:760px){
+  body{font-size:16px}
+  html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px)}
+  .wrap{padding:0 16px}
+  section{padding:40px 0 !important}
+  section h2{font-size:30px}
+  .sub{margin:10px 0 22px}
+
+  /* Navigasi: logo di atas, menu bisa digeser ke samping */
+  .nav .wrap{height:auto;flex-direction:column;align-items:flex-start;gap:0;padding-top:8px;padding-bottom:0}
+  .logo{font-size:22px}
+  .nav nav{display:flex;width:100%;gap:20px;padding:6px 0 10px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav nav::-webkit-scrollbar{display:none}
+
+  /* Hero */
+  .hero{padding:32px 0 44px}
+  .hero h1{font-size:38px}
+  .hero p{font-size:17px}
+  .hero .cta{flex-direction:column}
+  .hero .cta .btn{text-align:center;width:100%}
+  .badge{justify-self:center;width:100%;max-width:330px;font-size:52px;padding:18px 20px}
+
+  /* Slogan */
+  .slogans{gap:10px}
+  .slogans span{font-size:18px;padding:8px 16px}
+
+  /* Daftar harga */
+  .row{padding:14px 16px;gap:12px}
+  .row .n{font-size:16px}
+  .row .d{font-size:13px}
+  .row .p{font-size:19px}
+  .row .p small{font-size:12px}
+  .note span{font-size:14px}
+
+  /* Kalkulator */
+  .card{padding:18px}
+  .total{font-size:36px}
+
+  /* Cara kerja, galeri, info */
+  .steps{grid-template-columns:1fr}
+  .galeri{grid-template-columns:1fr}
+  .big{font-size:32px}
+  .contact-row{font-size:15px;overflow-wrap:anywhere}
+
+  /* Footer: beri ruang supaya tidak tertutup tombol WhatsApp */
+  footer{padding:28px 0 calc(96px + env(safe-area-inset-bottom,0px))}
+  .footer-logo{width:96px;height:96px}
+  .copyright{font-size:13px}
+
+  /* Tombol WhatsApp melayang */
+  .wa-float{width:54px;height:54px;right:16px}
+  .wa-float svg{width:28px;height:28px}
+}
+
+/* HP yang sangat kecil */
+@media (max-width:380px){
+  .hero h1{font-size:32px}
+  .badge{font-size:44px}
+  .row{flex-wrap:wrap}
+}
