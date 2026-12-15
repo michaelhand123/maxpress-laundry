@@ -205,3 +205,25 @@ body{overflow-x:hidden}
   .badge{font-size:44px}
   .row{flex-wrap:wrap}
 }
+/* ===== Header baru: biru terang ===== */
+header.nav{background:linear-gradient(90deg,#2a9bff,#0b6fd6);border-bottom:4px solid var(--yellow);box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.nav .wrap{height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:48px;height:48px;border-radius:50%;background:#fff;padding:2px;object-fit:contain;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.brand-name{font-family:'Baloo 2',sans-serif;font-weight:800;font-size:30px;color:#fff;letter-spacing:.01em;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.brand-name b{color:var(--yellow)}
+.brand-sub{margin-top:3px;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#dcefff}
+header.nav nav{gap:6px}
+header.nav nav a{color:#fff;padding:8px 14px;border-radius:999px;border-bottom:0;font-size:15px;font-weight:700;transition:background .15s,color .15s}
+header.nav nav a:hover,header.nav nav a:focus-visible{background:var(--yellow);color:#17212b}
+
+@media (max-width:760px){
+  .nav .wrap{height:auto;padding-top:8px;padding-bottom:0}
+  .brand img{width:40px;height:40px}
+  .brand-name{font-size:25px}
+  .brand-sub{font-size:10px}
+  header.nav nav{gap:8px;padding:8px 0 12px}
+  header.nav nav a{padding:6px 14px;font-size:14px;background:rgba(255,255,255,.16)}
+}
+@media (prefers-reduced-motion:reduce){header.nav nav a{transition:none}}

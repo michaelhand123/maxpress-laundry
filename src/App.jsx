@@ -64,7 +64,13 @@ function Nav() {
   return (
     <header className="nav">
       <div className="wrap">
-        <a className="logo" href="#atas">Ma<b>X</b>press</a>
+        <a className="brand" href="#atas" aria-label="MaXpress Coin Laundry, ke atas halaman">
+          <img src="/logo.png" alt="" />
+          <span className="brand-text">
+            <span className="brand-name">Ma<b>X</b>press</span>
+            <span className="brand-sub">Coin Laundry</span>
+          </span>
+        </a>
         <nav>
           <a href="#harga">Daftar harga</a>
           <a href="#hitung">Hitung biaya</a>
@@ -218,7 +224,7 @@ function Galeri() {
   return (
     <section id="galeri" style={{ paddingTop: 0 }}>
       <div className="wrap">
-        <h2>Lihat gerai kami</h2>
+        <h2>Lihat laundry kami</h2>
         <p className="sub">Mesin Maytag yang kami pakai dan lokasi gerai tempat Anda bisa datang.</p>
         <div className="galeri">
           {foto.map((f) => (
@@ -242,7 +248,7 @@ function Info() {
             <p style={{ margin: '0 0 6px', color: 'var(--muted)' }}>Jam buka</p>
             <div className="big">{C.jam}</div>
             <p style={{ margin: '8px 0 0' }}>
-              Buka setiap hari kecuali untuk tanggal 25 November tutup , laundry full service only.
+              Buka setiap hari kecuali untuk tanggal 20 & 21 Januari 2027 tutup , laundry full service only.
             </p>
           </div>
           <div className="card">
