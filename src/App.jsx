@@ -23,7 +23,7 @@ const layanan = [
 ]
 
 const keunggulan = [
-  { t: 'Cepat', d: 'Selesai 90 menit, atau 3 jam untuk layanan setrika.', i: 'clock' },
+  { t: 'Cepat', d: 'Cuci, cuci kering & keringin selesai 90 menit. Setrika 3 jam.', i: 'clock' },
   { t: 'Bersih', d: 'Dicuci dengan mesin Maytag Commercial Laundry.', i: 'sparkle' },
   { t: 'Higienis', d: 'Keluar wangi, rapi, dan siap pakai.', i: 'shield' },
   { t: 'Tidak dicampur', d: 'Setiap cucian diproses sendiri, tidak dicampur dengan punya orang lain.', i: 'layers' },
@@ -106,7 +106,7 @@ function Hero() {
             <a className="btn btn-ghost" href="#hitung">Hitung biaya</a>
           </div>
           <dl className="stats">
-            <div><dt>90 menit</dt><dd>Cuci kering selesai</dd></div>
+            <div><dt>90 menit</dt><dd>Cuci, cuci kering &amp; keringin</dd></div>
             <div><dt>Rp10rb</dt><dd>Mulai per 5 kg</dd></div>
             <div><dt>Maytag</dt><dd>Mesin komersial</dd></div>
           </dl>
@@ -114,10 +114,16 @@ function Hero() {
         <div className="hero-media">
           <img src="/foto-mesin.png" alt="Deretan mesin cuci dan pengering Maytag di dalam gerai" />
           <div className="float-card">
-            <span className="fc-icon"><Icon name="clock" /></span>
-            <div>
-              <b>90 menit selesai</b>
-              <small>3 jam untuk layanan setrika</small>
+            <div className="fc-item">
+              <span className="fc-icon"><Icon name="clock" /></span>
+              <div>
+                <b>90 menit selesai</b>
+                <small>Khusus cuci, cuci kering &amp; keringin</small>
+              </div>
+            </div>
+            <div className="fc-item fc-side">
+              <b>3 jam</b>
+              <small>Layanan setrika</small>
             </div>
           </div>
         </div>
